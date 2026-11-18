@@ -69,7 +69,6 @@ MonoBehaviour:
       - rid: 1865202855831667027
     m_RuntimeSettings:
       m_List:
-<<<<<<< HEAD:Assets/Settings/UniversalRenderPipelineGlobalSettings.asset
       - rid: 7752762179098771456
       - rid: 7752762179098771457
       - rid: 7752762179098771459
@@ -86,23 +85,6 @@ MonoBehaviour:
       - rid: 5406026383943008265
       - rid: 5406026383943008267
   m_AssetVersion: 11
-=======
-      - rid: 1865202855831666994
-      - rid: 1865202855831666996
-      - rid: 1865202855831666997
-      - rid: 1865202855831666998
-      - rid: 1865202855831667004
-      - rid: 1865202855831667005
-      - rid: 1865202855831667006
-      - rid: 1865202855831667010
-      - rid: 1865202855831667015
-      - rid: 1865202855831667018
-      - rid: 1865202855831667020
-      - rid: 1865202855831667022
-      - rid: 1865202855831667024
-      - rid: 1865202855831667026
-  m_AssetVersion: 10
->>>>>>> 1579acec1aabfbdf4556b66217e0258f7c75bebe:Assets/UniversalRenderPipelineGlobalSettings.asset
   m_ObsoleteDefaultVolumeProfile: {fileID: 0}
   m_RenderingLayerNames:
   - Default
