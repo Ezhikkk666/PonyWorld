@@ -13,9 +13,10 @@ MonoBehaviour:
   m_Name: Fluttershy
   m_EditorClassIdentifier: Assembly-CSharp::PonyDefinition
   _id: fluttershy
-  _displayName: fluttershy
+  _displayName: 
   _description: 
-  _icon: {fileID: 0}
+  _icon: {fileID: -8395561000624323526, guid: 7ba3bada1921a8043a9e6dde0dac060c, type: 3}
+  _background: {fileID: 3684732902739343859, guid: 474ce57d7c1704418af05d72d996ae5e, type: 3}
   _baseBuyPrice: 100
   _baseUpgradePrice: 50
   _upgradePriceMultiplier: 1.5

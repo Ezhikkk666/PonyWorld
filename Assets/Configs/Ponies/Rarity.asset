@@ -13,9 +13,10 @@ MonoBehaviour:
   m_Name: Rarity
   m_EditorClassIdentifier: Assembly-CSharp::PonyDefinition
   _id: rarity
-  _displayName: rarity
+  _displayName: 
   _description: 
   _icon: {fileID: 0}
+  _background: {fileID: 0}
   _baseBuyPrice: 500
   _baseUpgradePrice: 250
   _upgradePriceMultiplier: 1.5

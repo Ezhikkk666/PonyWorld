@@ -13,9 +13,10 @@ MonoBehaviour:
   m_Name: Twilight
   m_EditorClassIdentifier: Assembly-CSharp::PonyDefinition
   _id: twilight
-  _displayName: twilight
+  _displayName: 
   _description: 
   _icon: {fileID: 0}
+  _background: {fileID: 0}
   _baseBuyPrice: 1000
   _baseUpgradePrice: 500
   _upgradePriceMultiplier: 1.5
