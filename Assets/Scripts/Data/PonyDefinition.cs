@@ -8,6 +8,7 @@ public class PonyDefinition : ScriptableObject
     [SerializeField] private string _displayName;
     [SerializeField, TextArea] private string _description;
     [SerializeField] private Sprite _icon;
+    [SerializeField] private Sprite _background;
 
     [Header("Prices")]
     [SerializeField] private int _baseBuyPrice = 100;
@@ -28,6 +29,7 @@ public class PonyDefinition : ScriptableObject
     public string DisplayName => _displayName;
     public string Description => _description;
     public Sprite Icon => _icon;
+    public Sprite Background => _background;
     public int BaseBuyPrice => _baseBuyPrice;
     public int BaseUpgradePrice => _baseUpgradePrice;
     public float UpgradePriceMultiplier => _upgradePriceMultiplier;

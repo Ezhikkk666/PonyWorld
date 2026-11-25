@@ -6,6 +6,7 @@ public class PonyShopCard : MonoBehaviour
 {
     [Header("UI refs")]
     [SerializeField] private Image _iconImage;
+    [SerializeField] private Image _backgroundImage;
     [SerializeField] private TMP_Text _nameText;
     [SerializeField] private TMP_Text _levelText;
     [SerializeField] private TMP_Text _incomeText;
@@ -23,6 +24,7 @@ public class PonyShopCard : MonoBehaviour
         _priceText.text = definition.BaseBuyPrice.ToString();
 
         _iconImage.sprite = definition.Icon;
+        _backgroundImage.sprite = definition.Background;
         _nameText.text = definition.DisplayName;
 
         _actionButton.onClick.AddListener(_onActionClicked);

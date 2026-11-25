@@ -15,7 +15,8 @@ MonoBehaviour:
   _id: applejack
   _displayName: applejack
   _description: 
-  _icon: {fileID: 0}
+  _icon: {fileID: 4824437945660847075, guid: 6f15baf28361db44fbd41e5b4fa1b3fe, type: 3}
+  _background: {fileID: 5910958602228081426, guid: 8fa9b94910c42a0458e583c91e70542c, type: 3}
   _baseBuyPrice: 50
   _baseUpgradePrice: 25
   _upgradePriceMultiplier: 1.5
