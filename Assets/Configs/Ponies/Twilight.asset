@@ -17,7 +17,7 @@ MonoBehaviour:
   _description: 
   _icon: {fileID: 0}
   _background: {fileID: 0}
-  _baseBuyPrice: 1000
+  _baseBuyPrice: 2
   _baseUpgradePrice: 500
   _upgradePriceMultiplier: 1.5
   _baseIncomeAmount: 5
