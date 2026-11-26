@@ -92,7 +92,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PonyDisplay
   _iconImage: {fileID: 3847880551334985958}
-  _levelText: {fileID: 1420183384157429785}
+  _levelText: {fileID: 0}
 --- !u!114 &7695634194315217906
 MonoBehaviour:
   m_ObjectHideFlags: 0
