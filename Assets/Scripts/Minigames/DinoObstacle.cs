@@ -6,12 +6,15 @@ public class DinoObstacle : MonoBehaviour
     [SerializeField] private float _despawnMargin = 200f;
 
     private float _speed;
+    private bool _isFlying;
 
     public RectTransform Rect => _rect;
+    public bool IsFlying => _isFlying;
 
-    public void Setup(float speed)
+    public void Setup(float speed, bool isFlying)
     {
         _speed = speed;
+        _isFlying = isFlying;
     }
 
     private void Update()

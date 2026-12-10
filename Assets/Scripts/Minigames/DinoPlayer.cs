@@ -7,11 +7,14 @@ public class DinoPlayer : MonoBehaviour
     [SerializeField] private float _jumpForce = 1100f;
     [SerializeField] private float _groundY = 40f;
     [SerializeField] private float _startX = -300f;
+    [SerializeField] private int _maxJumps = 2;
 
     private float _velocityY;
-    private bool _isGrounded = true;
+    private int _jumpsLeft;
 
     public RectTransform Rect => _rect;
+
+    private void Start() => _jumpsLeft = _maxJumps;
 
     private void Update()
     {
@@ -22,7 +25,7 @@ public class DinoPlayer : MonoBehaviour
         {
             y = _groundY;
             _velocityY = 0f;
-            _isGrounded = true;
+            _jumpsLeft = _maxJumps;
         }
 
         _rect.anchoredPosition = new Vector2(_rect.anchoredPosition.x, y);
@@ -35,16 +38,16 @@ public class DinoPlayer : MonoBehaviour
 
     public void Jump()
     {
-        if (!_isGrounded)
+        if (_jumpsLeft <= 0)
             return;
         _velocityY = _jumpForce;
-        _isGrounded = false;
+        _jumpsLeft--;
     }
 
     public void ResetToStart()
     {
         _rect.anchoredPosition = new Vector2(_startX, _groundY);
         _velocityY = 0f;
-        _isGrounded = true;
+        _jumpsLeft = _maxJumps;
     }
 }

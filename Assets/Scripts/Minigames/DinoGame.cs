@@ -38,7 +38,7 @@ public class DinoGame : MonoBehaviour
             _updateScoreText();
         }
 
-        _checkCollision();
+        CheckCollision();
     }
 
     public void StartGame()
@@ -84,9 +84,9 @@ public class DinoGame : MonoBehaviour
         _gameOverPanel.SetActive(true);
     }
 
-    private void _checkCollision()
+    private void CheckCollision()
     {
-        Rect playerRect = _getWorldRect(_player.Rect);
+        Rect playerRect = GetWorldRect(_player.Rect);
 
         for (int i = 0; i < _obstacleRoot.childCount; i++)
         {
@@ -94,7 +94,7 @@ public class DinoGame : MonoBehaviour
             if (child == null)
                 continue;
 
-            if (playerRect.Overlaps(_getWorldRect(child)))
+            if (playerRect.Overlaps(GetWorldRect(child)))
             {
                 OnPlayerDied();
                 return;
@@ -102,7 +102,7 @@ public class DinoGame : MonoBehaviour
         }
     }
 
-    private static Rect _getWorldRect(RectTransform rt)
+    private static Rect GetWorldRect(RectTransform rt)
     {
         var corners = new Vector3[4];
         rt.GetWorldCorners(corners);
