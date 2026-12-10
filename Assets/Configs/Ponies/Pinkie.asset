@@ -15,7 +15,7 @@ MonoBehaviour:
   _id: pinkie
   _displayName: 
   _description: 
-  _icon: {fileID: 0}
+  _icon: {fileID: 7492099704459566542, guid: a5f8e272438fcb14db14af911ba27b0a, type: 3}
   _background: {fileID: 0}
   _baseBuyPrice: 5000
   _baseUpgradePrice: 100
