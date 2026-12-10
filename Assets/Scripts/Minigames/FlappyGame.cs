@@ -124,7 +124,6 @@ public class FlappyGame : MonoBehaviour
             var child = _columnRoot.GetChild(i) as RectTransform;
             if (child == null) continue;
 
-            // У колонны могут быть дочерние Image (верх/низ).
             for (int j = 0; j < child.childCount; j++)
             {
                 var part = child.GetChild(j) as RectTransform;
