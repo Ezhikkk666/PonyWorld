@@ -14,14 +14,19 @@ public class DinoSpawner : MonoBehaviour
     [SerializeField] private float _obstacleSpeed = 500f;
     [SerializeField] private float _spawnMargin = 100f;
     [SerializeField] private float _groundY = 40f;
+    [SerializeField] private float _flyingHeight = 250f;
+    [SerializeField] private float _flyingChance = 0.3f;
+    [SerializeField] private float _minDistance = 400f;
 
     private float _timer;
     private bool _isSpawning;
+    private float _lastSpawnX;
 
-    public  void StartSpawning()
+    public void StartSpawning()
     {
-        _clearAll();
+        ClearAll();
         _timer = Random.Range(_minInterval, _maxInterval);
+        _lastSpawnX = 0f;
         _isSpawning = true;
     }
 
@@ -38,21 +43,34 @@ public class DinoSpawner : MonoBehaviour
         _timer -= Time.deltaTime;
         if (_timer <= 0f)
         {
-            _spawnOne();
+            SpawnOne();
             _timer = Random.Range(_minInterval, _maxInterval);
         }
     }
 
-    private void _spawnOne()
+    private void SpawnOne()
     {
+        bool isFlying = Random.value < _flyingChance;
+        float y = isFlying ? _groundY + _flyingHeight : _groundY;
+
         var obstacle = Instantiate(_obstaclePrefab, _spawnParent);
-        obstacle.Setup(_obstacleSpeed);
+        obstacle.Setup(_obstacleSpeed, isFlying);
 
         float spawnX = _spawnParent.rect.width * 0.5f + _spawnMargin;
-        obstacle.Rect.anchoredPosition = new Vector2(spawnX, _groundY);
+        obstacle.Rect.anchoredPosition = new Vector2(spawnX, y);
+
+        if (_lastSpawnX != 0)
+        {
+            float distance = spawnX - _lastSpawnX;
+            if (distance < _minDistance)
+            {
+                _timer = 0.1f;
+                return;
+            }
+        }
     }
 
-    private void _clearAll()
+    private void ClearAll()
     {
         for (int i = _spawnParent.childCount - 1; i >= 0; i--)
         {
