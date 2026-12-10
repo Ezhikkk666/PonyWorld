@@ -2207,11 +2207,9 @@ ParticleSystem:
     uvChannelMask: -1
     rowMode: 1
     sprites:
-    - sprite: {fileID: -6194618091708493145, guid: d9ecfdb9330d9fc43aa13e47c993d494, type: 3}
-    - sprite: {fileID: -8395561000624323526, guid: 7ba3bada1921a8043a9e6dde0dac060c, type: 3}
-    - sprite: {fileID: 4824437945660847075, guid: 6f15baf28361db44fbd41e5b4fa1b3fe, type: 3}
-    - sprite: {fileID: 2547373191176519042, guid: f59a0e2e09660954cbf586af1379153a, type: 3}
-    - sprite: {fileID: 5910958602228081426, guid: 8fa9b94910c42a0458e583c91e70542c, type: 3}
+    - sprite: {fileID: -5589738616516327602, guid: 754dd5927b79d724dbf527bd003720c5, type: 3}
+    - sprite: {fileID: 452737844495311793, guid: 01ab1d0a71b8e1b419993d88847e3976, type: 3}
+    - sprite: {fileID: 9056792825790802804, guid: d396bee99257de34aa5725b962d5ae96, type: 3}
     flipU: 0
     flipV: 0
   VelocityModule:
@@ -5865,7 +5863,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 13, y: 112}
+  m_AnchoredPosition: {x: 13, y: 119.7}
   m_SizeDelta: {x: 160, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &986596583
@@ -5889,7 +5887,7 @@ MonoBehaviour:
     m_SelectOnRight: {fileID: 0}
   m_Transition: 1
   m_Colors:
-    m_NormalColor: {r: 0.21960786, g: 0.21960786, b: 0.21960786, a: 0}
+    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
     m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
     m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
     m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
@@ -5937,15 +5935,15 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 1, g: 1, b: 1, a: 0}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
+  m_Sprite: {fileID: 2561990121479794326, guid: 2430e98384679db4382659c2fe27ed61, type: 3}
+  m_Type: 3
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -6321,8 +6319,8 @@ Transform:
   m_GameObject: {fileID: 1517668632}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -3, y: -5, z: -9719.999}
-  m_LocalScale: {x: 37.992764, y: 24.916103, z: 68.86188}
+  m_LocalPosition: {x: -3, y: -5, z: -9719.998}
+  m_LocalScale: {x: 9.112944, y: 5.976376, z: 16.517208}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 986596582}
@@ -6376,7 +6374,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -478593129339205829, guid: c1039c69d924cd449ac7af3c38b700bb, type: 3}
+  m_Sprite: {fileID: 2561990121479794326, guid: 2430e98384679db4382659c2fe27ed61, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -6421,7 +6419,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -6, y: 0}
+  m_AnchoredPosition: {x: -6, y: -1.8999996}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1835571858
